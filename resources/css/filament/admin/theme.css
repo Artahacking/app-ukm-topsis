@@ -1,0 +1,40 @@
+@import "../../../../vendor/filament/filament/resources/css/theme.css";
+
+@config 'tailwind.config.js';
+
+.fi-simple-layout {
+    @apply bg-green-100/50;
+}
+
+.fi-simple-main {
+    background-color: #007f3f;
+}
+
+.fi-sidebar {
+    background-color: #007f3f;
+}
+
+.fi-topbar {
+    background-color: #007f3f;
+}
+
+.fi-sidebar-header {
+    background-color: #007f3f;
+}
+
+.fi-active .fi-sidebar-item-icon {
+    color: #f4b100;
+}
+
+.fi-sidebar-group-label {
+    color: #000000 !important;
+    font-weight: bold !important;
+}
+
+.fi-sidebar-item-icon {
+    color: white;
+}
+
+.fi-active .fi-sidebar-item-icon {
+    color: #f4b100;
+}
